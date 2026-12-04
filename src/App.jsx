@@ -13,7 +13,6 @@ import AdultServices from "./pages/AdultServices";
 import ToneServicesPage from "./pages/ToneServicesPage";
 import FirstVisit from "./pages/FirstVisit";
 import FAQ from "./pages/FAQ";
-import Team from "./pages/Team";
 import Gallery from "./pages/Gallery";
 import LocationsOverview from "./pages/LocationsOverview";
 import LocationPage from "./pages/LocationPage";
@@ -39,7 +38,6 @@ const pagePaths = {
   "Orthodontics": "/orthodontics",
   "First Visit": "/first-visit",
   "FAQ": "/faq",
-  "Team": "/team",
   "Gallery": "/gallery",
   "Locations-Overview": "/locations",
   "Alexandria • Sporting": "/locations/alexandria-sporting",
@@ -145,7 +143,6 @@ export default function App() {
         />
         <FirstVisit active={is("First Visit")} />
         <FAQ active={is("FAQ")} />
-        <Team active={is("Team")} />
         <Gallery active={is("Gallery")} />
         <LocationsOverview active={is("Locations-Overview")} />
         {locationPages.map((loc) => (
