@@ -103,12 +103,6 @@ export const locations = [
   { label: "New Cairo • FamBam", url: "https://maps.app.goo.gl/ckRKc7LmGDcmc6L76" },
 ];
 
-export const team = [
-  { name: "Dr. Placeholder Name", role: "General Dentist" },
-  { name: "Dr. Placeholder Name", role: "Pediatric Dentist" },
-  { name: "Dr. Placeholder Name", role: "Orthodontist" },
-  { name: "Dr. Placeholder Name", role: "Cosmetic Dentist" },
-];
 
 export const galleryImages = [];
 

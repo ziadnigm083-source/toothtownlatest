@@ -187,15 +187,7 @@ export const ar = {
   "When should I start thinking about braces for my child?": "متى يجب أن أبدأ بالتفكير في تقويم أسنان لطفلي؟",
   "An orthodontic check around age 7 is a good idea, even if it's just to monitor growth. Not every child needs early treatment, but catching certain issues early can make later treatment simpler.": "من الجيد إجراء فحص تقويمي في حدود سن 7 سنوات، ولو لمجرد متابعة النمو. لا يحتاج كل طفل إلى علاج مبكر، لكن اكتشاف بعض المشكلات مبكرًا قد يجعل العلاج لاحقًا أسهل.",
 
-  // ---- team ----
-  "Meet our team": "تعرّف على فريقنا",
-  "The people behind your smile": "الأشخاص الذين يقفون خلف ابتسامتك",
-  "Placeholder profiles — real names, photos, and bios coming soon.": "ملفات تعريفية مؤقتة — الأسماء والصور والنبذات الحقيقية قريبًا.",
-  "Dr. Placeholder Name": "د. اسم تجريبي",
-  "General Dentist": "طبيب أسنان عام",
-  "Pediatric Dentist": "طبيب أسنان أطفال",
-  "Orthodontist": "أخصائي تقويم أسنان",
-  "Cosmetic Dentist": "طبيب تجميل أسنان",
+
 
   // ---- gallery ----
   "A look inside ToothTown": "نظرة داخل ToothTown",
