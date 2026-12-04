@@ -79,6 +79,12 @@ export default function App() {
     [observeRevealIn]
   );
 
+  // An old link to a page that no longer exists (for example /team) shows Home with a clean "/" address.
+  useEffect(() => {
+    const path = window.location.pathname.replace(/\/+$/, "") || "/";
+    if (path !== "/" && !pathTabs[path]) window.history.replaceState({}, "", "/");
+  }, []);
+
   // Keep the selected page in sync with browser Back and Forward buttons.
   useEffect(() => {
     const handlePopState = () => {
