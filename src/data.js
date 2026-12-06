@@ -103,6 +103,7 @@ export const locations = [
   { label: "New Cairo • FamBam", url: "https://maps.app.goo.gl/ckRKc7LmGDcmc6L76" },
 ];
 
+
 export const galleryImages = [];
 
 export const whyStats = [

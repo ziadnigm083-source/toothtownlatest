@@ -87,7 +87,7 @@ export default function Header({ activeTab, setTab, mobileOpen, setMobileOpen, o
         </div>
       </div>
 
-      <div className={(mobileOpen ? "" : "hidden ") + "mobile-menu-panel border-t border-slate-200 bg-white md:hidden"}>
+      <div className={(mobileOpen ? "" : "hidden ") + "mobile-menu-panel border-t border-slate-200 bg-white shadow-lg md:hidden"}>
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4 sm:px-6 lg:px-8">
           {navStructure.map((item) => {
             if (typeof item === "string") {

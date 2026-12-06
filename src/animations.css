@@ -170,9 +170,14 @@ img { transition: transform .55s var(--tt-motion), filter .4s ease; }
 
 /* Mobile navigation: scroll inside the open menu, never the page behind it. */
 @media (max-width: 767px) {
+  /* Anchored under the sticky header, so it shows wherever the page is scrolled. */
   .mobile-menu-panel {
-    max-height: calc(100vh - 88px);
-    max-height: calc(100dvh - 88px);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - 100px);
+    max-height: calc(100dvh - 100px);
     overflow-y: auto !important;
     overflow-x: hidden !important;
     overscroll-behavior-y: contain;

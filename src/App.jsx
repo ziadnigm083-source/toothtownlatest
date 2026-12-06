@@ -98,17 +98,6 @@ export default function App() {
     return () => window.removeEventListener("popstate", handlePopState);
   }, [observeRevealIn]);
 
-  // Keep the page behind the mobile menu from scrolling while the menu itself
-  // remains independently scrollable on touch devices.
-  useEffect(() => {
-    if (!mobileOpen) return;
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.body.style.overflow = previousOverflow;
-    };
-  }, [mobileOpen]);
-
   // Clicking anywhere closes any open dropdown.
   useEffect(() => {
     const close = () => setOpenMenu(null);
